@@ -1,0 +1,16 @@
+{
+  "name": "Fake Screen Time",
+  "short_name": "Fake Time",
+  "start_url": "/index.html",
+  "display": "fullscreen",
+  "background_color": "#ffffff",
+  "theme_color": "#e9ebf5",
+  "description": "Fool your parents with a fake screen time dialog",
+  "icons": [
+    {
+      "src": "hourglass.png",
+      "type": "image/png"
+    }
+  ],
+    "orientation": "landscape-primary"
+}
